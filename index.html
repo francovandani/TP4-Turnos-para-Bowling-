@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>SISTEMA DE TURNOS</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <h1>Turnos para "Bowling"</h1>
+    <div class="app">
+
+        <!-- IZQUIERDA -->
+        <div class="sidebar">
+
+            <div id="seccion-anotar" class="card">
+                <h2>Agregar Turno</h2>
+
+                <input type="text" id="nombre" placeholder="Nombre">
+
+                <button id="anotar" class="boton">
+                    Agregar
+                </button>
+            </div>
+
+            <div class="control">
+
+                <button id="atender" class="boton grande">
+                    Siguiente
+                </button>
+
+                <button id="pausa" class="boton">
+                    Pausar
+                </button>
+
+                <button id="resetear" class="boton peligro">
+                    Resetear
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- DERECHA -->
+        <div class="display">
+
+            <h1>Pantalla de Turnos</h1>
+
+            <div id="visor" class="numero">
+                ---
+            </div>
+
+            <!-- CONTADOR -->
+            <div class="contador">
+                Personas en espera:
+                <span id="contador-turnos">0</span>
+            </div>
+
+            <div class="card lista-card">
+                <h2>Lista de Espera</h2>
+
+                <ul id="lista"></ul>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="scrips.js"></script>
+
+</body>
+</html>
